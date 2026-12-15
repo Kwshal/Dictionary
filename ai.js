@@ -7,7 +7,7 @@ let chatSoFar = ''
 async function handleAIResponse(text) {
   const li = document.createElement("li");
   li.classList.add("response");
-  li.textContent = "Thinking...";
+  li.textContent = "Typing...";
   messages.appendChild(li);
 
   try {
