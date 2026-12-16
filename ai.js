@@ -1,13 +1,22 @@
 const inputArea = document.getElementById("input-area");
 const messages = document.getElementById("messages");
 const sendButton = document.getElementById("send-button");
+const clearBtn = document.getElementById("clear-btn")
+
+clearBtn.addEventListener('click', clearChat)
 
 let chatSoFar = ''
+
+function clearChat() {
+  chatSoFar = ''
+  messages.innerHTML = ''
+  console.log('cleared');
+}
 
 async function handleAIResponse(text) {
   const li = document.createElement("li");
   li.classList.add("response");
-  li.textContent = "Typing...";
+  // li.textContent = "Typing...";
   messages.appendChild(li);
 
   try {

@@ -169,11 +169,13 @@ li::before {
 
 #names-list:not(:empty) li::before {
      content: "@";
+     margin-right: 5px;
      color: #555;
 }
 
 #places-list:not(:empty) li::before {
      content: "#";
+     margin-right: 5px;
      color: #555;
 }
 
